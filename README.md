@@ -1,10 +1,10 @@
-# Experiment 3: Creating a Basic HTTP Server Using Node.js
+# Experiment 4: Building a Basic GraphQL API
 
 **Course:** FSD Workshop-I (25VA351) | **Branch:** ECE | **Session:** 2026–27  
 **Course Outcome:** CO3 | **Knowledge Level:** K3
 
 ## Aim / Problem statement
-Create a basic HTTP server using `http.createServer()`, respond with `Hello World`, and return suitable response headers and status code.
+Set up a basic GraphQL API using GraphQL with Express integration. Define a schema, resolvers and query endpoint.
 
 ## Objectives
 - Understand and implement the experiment's core concept.
