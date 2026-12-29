@@ -1,10 +1,10 @@
-# Experiment 4: Building a Basic GraphQL API
+# Experiment 5: Implementing GET, POST, PUT and DELETE Routes in Node.js
 
 **Course:** FSD Workshop-I (25VA351) | **Branch:** ECE | **Session:** 2026–27  
 **Course Outcome:** CO3 | **Knowledge Level:** K3
 
 ## Aim / Problem statement
-Set up a basic GraphQL API using GraphQL with Express integration. Define a schema, resolvers and query endpoint.
+Create Node.js routes that handle GET, POST, PUT and DELETE requests using the built-in HTTP module.
 
 ## Objectives
 - Understand and implement the experiment's core concept.
