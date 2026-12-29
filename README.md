@@ -1,14 +1,24 @@
-# Experiment 8: MongoDB CRUD Operations Using mongosh
+# Experiment 9: Developing a REST API Using Express and MongoDB
 
-**Aim:** Insert five student documents, query age greater than 20, update age with `$set`, and delete one record.
+## Aim
+Build a Mongoose-backed student API with POST, GET, PUT and DELETE endpoints.
+
+## Setup
+```bash
+npm install
+```
+Copy `.env.example` to `.env`, then set `MONGODB_URI` to your local MongoDB URI or Atlas connection string. Keep `.env` private.
 
 ## Run
-1. Start MongoDB and open `mongosh`.
-2. Open/copy `crud.js` into mongosh (or run `mongosh < crud.js` from a terminal where the shell is available).
-3. If rerunning, note that the five fixed roll numbers may already exist. Clear only this experiment's test data first if required: `db.students.deleteMany({rollNo: /^ECE10[1-5]$/})`.
+```bash
+npm start
+```
+Server default: `http://localhost:3003`
 
-## Expected verification
-- `insertMany()` inserts five records.
-- `find({age: {$gt: 20}})` returns students older than 20.
-- `updateOne()` changes ECE102 age to 22 using `$set`.
-- `deleteOne()` removes ECE104; four records from this test batch remain (unless the collection already had other records).
+## Postman tests
+- `POST /students` — JSON body: `{"rollNo":"ECE201","name":"Anurag","age":20,"branch":"ECE"}` (use your own test record).
+- `GET /students` — list records.
+- `PUT /students/<mongo-id>` — JSON body with fields to update, e.g. `{"age":21}`.
+- `DELETE /students/<mongo-id>` — delete the selected record.
+
+Use the `_id` returned by POST/GET for PUT and DELETE. Expected statuses: POST 201, GET 200, successful PUT/DELETE 200, invalid ID 400, missing record 404. Capture each Postman response.
