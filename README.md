@@ -1,10 +1,10 @@
-# Experiment 2: File Handling Using the Node.js fs Module
+# Experiment 3: Creating a Basic HTTP Server Using Node.js
 
 **Course:** FSD Workshop-I (25VA351) | **Branch:** ECE | **Session:** 2026–27  
-**Course Outcome:** CO2 | **Knowledge Level:** K3
+**Course Outcome:** CO3 | **Knowledge Level:** K3
 
 ## Aim / Problem statement
-Perform create, read, append/update and delete operations on files using the Node.js `fs` module.
+Create a basic HTTP server using `http.createServer()`, respond with `Hello World`, and return suitable response headers and status code.
 
 ## Objectives
 - Understand and implement the experiment's core concept.
