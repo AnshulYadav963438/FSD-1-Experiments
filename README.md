@@ -1,24 +1,32 @@
-# Experiment 9: Developing a REST API Using Express and MongoDB
+# Experiment 10: Version Control and GitHub Submission
 
 ## Aim
-Build a Mongoose-backed student API with POST, GET, PUT and DELETE endpoints.
+Initialize a local Git repository, commit the Express/MongoDB project and push it to GitHub without secrets.
 
-## Setup
+## Procedure
+1. Create a new empty GitHub repository (for example, `fsd-student-api`). If your local project already has a README, do not initialize the remote with another README.
+2. In the project root, ensure `.gitignore` excludes `node_modules/` and `.env`.
+3. Run:
+   ```bash
+   git init
+   git branch -M main
+   git add .
+   git status
+   git commit -m "Initial student REST API"
+   git remote add origin https://github.com/<YOUR-USERNAME>/<YOUR-REPOSITORY>.git
+   git push -u origin main
+   ```
+4. Refresh GitHub and verify README, `.gitignore`, package files and source code are visible.
+5. Confirm `.env` and `node_modules/` are not uploaded.
+
+## Experiment-by-experiment commits
+The instruction sheet asks you to complete, verify, screenshot, commit and push each experiment before starting the next. From the repository root, for example:
 ```bash
-npm install
+git add Experiment-01-Event-Loop
+git commit -m "Experiment 01: Node.js event loop"
+git push
 ```
-Copy `.env.example` to `.env`, then set `MONGODB_URI` to your local MongoDB URI or Atlas connection string. Keep `.env` private.
+Repeat for Experiments 02–12, adjusting the folder and commit message. Do not use fake commit hashes or claim a push until GitHub confirms it.
 
-## Run
-```bash
-npm start
-```
-Server default: `http://localhost:3003`
-
-## Postman tests
-- `POST /students` — JSON body: `{"rollNo":"ECE201","name":"Anurag","age":20,"branch":"ECE"}` (use your own test record).
-- `GET /students` — list records.
-- `PUT /students/<mongo-id>` — JSON body with fields to update, e.g. `{"age":21}`.
-- `DELETE /students/<mongo-id>` — delete the selected record.
-
-Use the `_id` returned by POST/GET for PUT and DELETE. Expected statuses: POST 201, GET 200, successful PUT/DELETE 200, invalid ID 400, missing record 404. Capture each Postman response.
+## Security
+If a secret was committed, deleting the file in a later commit does not erase it from Git history. Revoke/rotate the exposed credential.
