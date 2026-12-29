@@ -1,24 +1,40 @@
-# Experiment 9: Developing a REST API Using Express and MongoDB
+# Experiment 1: Node.js Event-Driven Programming and Event Loop
 
-## Aim
-Build a Mongoose-backed student API with POST, GET, PUT and DELETE endpoints.
+**Course:** FSD Workshop-I (25VA351) | **Branch:** ECE | **Session:** 2026–27  
+**Course Outcome:** CO1 | **Knowledge Level:** K2
 
-## Setup
-```bash
-npm install
-```
-Copy `.env.example` to `.env`, then set `MONGODB_URI` to your local MongoDB URI or Atlas connection string. Keep `.env` private.
+## Aim / Problem statement
+Create a custom EventEmitter that triggers `greet` and `exit`, simulate DOM-like event handling using Node.js `events`, and observe the event loop with `process.nextTick()`, `setTimeout()` and `setImmediate()`.
 
-## Run
-```bash
-npm start
-```
-Server default: `http://localhost:3003`
+## Objectives
+- Understand and implement the experiment's core concept.
+- Run the program/application and verify the output.
+- Capture genuine terminal, browser, database or API-client evidence.
 
-## Postman tests
-- `POST /students` — JSON body: `{"rollNo":"ECE201","name":"Anurag","age":20,"branch":"ECE"}` (use your own test record).
-- `GET /students` — list records.
-- `PUT /students/<mongo-id>` — JSON body with fields to update, e.g. `{"age":21}`.
-- `DELETE /students/<mongo-id>` — delete the selected record.
+## Requirements
+- Node.js LTS and npm for Node.js experiments.
+- MongoDB / mongosh for database experiments.
+- Postman or equivalent for API experiments.
+- Git/GitHub for Experiment 10; Docker Desktop for Experiments 11–12.
 
-Use the `_id` returned by POST/GET for PUT and DELETE. Expected statuses: POST 201, GET 200, successful PUT/DELETE 200, invalid ID 400, missing record 404. Capture each Postman response.
+## Procedure
+1. Open this folder in VS Code (or use the tool specified in this experiment).
+2. Follow the setup and run commands in the section below.
+3. Verify the expected result; do not rely only on the sample output text.
+4. Save your own screenshots in `screenshots/`.
+5. Record any changes you made and explain them during viva.
+
+## Algorithm
+See the experiment-specific steps and code comments. In general: initialize tools, prepare inputs/configuration, execute the operation, handle invalid input/errors, and verify the resulting output/state.
+
+## Run / Execute
+See the experiment-specific instructions in this README or the accompanying `commands.md`.
+
+## Expected result
+The required behavior described in the aim should be visible in the terminal, browser, database shell or API client. Exact IDs, timestamps and MongoDB ObjectIds can differ between runs.
+
+## Screenshots
+Save genuine screenshots under this experiment's `screenshots/` folder. Suggested evidence is listed in the root README checklist.
+
+## Viva preparation
+Be ready to explain the purpose of each module/package, the request/response flow, the commands used, and how you verified the result.
