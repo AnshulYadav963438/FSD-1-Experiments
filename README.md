@@ -1,10 +1,10 @@
-# Experiment 1: Node.js Event-Driven Programming and Event Loop
+# Experiment 2: File Handling Using the Node.js fs Module
 
 **Course:** FSD Workshop-I (25VA351) | **Branch:** ECE | **Session:** 2026–27  
-**Course Outcome:** CO1 | **Knowledge Level:** K2
+**Course Outcome:** CO2 | **Knowledge Level:** K3
 
 ## Aim / Problem statement
-Create a custom EventEmitter that triggers `greet` and `exit`, simulate DOM-like event handling using Node.js `events`, and observe the event loop with `process.nextTick()`, `setTimeout()` and `setImmediate()`.
+Perform create, read, append/update and delete operations on files using the Node.js `fs` module.
 
 ## Objectives
 - Understand and implement the experiment's core concept.
